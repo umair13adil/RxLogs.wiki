@@ -16,7 +16,8 @@ dependencies {
 }
 ```
 ## Step 3. Initialize the library in your [Application Class](http://developer.android.com/reference/android/app/Application.html):
-```java
+
+```kotlin
 class MainApplication : Application() {
     
         override fun onCreate() {
@@ -40,7 +41,9 @@ private fun setUpPLogger() {
          }
 }
 ```
+
 ## Step 4. Register it in the manifest file
+
 ```xml
 <application
     android:name=".MainApplication"
