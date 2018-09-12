@@ -1,0 +1,2 @@
+### Clear Logs:
+    PLog.clearLogs()
