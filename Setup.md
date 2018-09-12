@@ -1,3 +1,16 @@
+Prerequisites
+-------------
+
+Logging is done on storage directory so it's very important to add these permissions to your project's manifest file first.
+
+```xml
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+```
+
+### **Note:** 
+**_Min API level supported is 16._**
+
 ## Step 1. Add the JitPack repository to your build file
 
 Add it in your root build.gradle at the end of repositories:
