@@ -1,8 +1,8 @@
 Welcome to the RxLogs wiki!
 
-RxLogs is written in Kotlin and supports RxJava2. It basically features two types of loggers **_(PLogger & DataLogger)_** with many of advanced features needed for logging. Logs are saved in storage directory of Android device. Logs can be compressed and exported as zip file or they can be read as plain String. All configuration is done on logs configuration file. RxLogs must be initialized on application class of project.
+RxLogs is written in Kotlin and supports RxJava2. It basically features two types of loggers **_(PLog & DataLog)_** with many of advanced features needed for logging. Logs are saved in storage directory of Android device. Logs can be compressed and exported as zip file or they can be read as plain String. All configuration is done on logs configuration file. RxLogs must be initialized on application class of project.
 
-# PLogs
+# PLog
 These are hourly log files. They will be created every time a data is sent to be logged to logger. Purpose of keeping separate log files is to easily find data during debugging. These logs are always initialized and accessed by 'PLog' object.
 
 ```kotlin
@@ -40,7 +40,8 @@ These logs are always initialized and accessed by calling following method:
 | customFormatClose | "" | Custom formatting closing character
 | logsRetentionPeriodInDays | 0 | Logs will be kept for this number of days
 | zipsRetentionPeriodInDays | 0 | Zip will be kept for this number of days
-| autoClearLogsOnExport | false | If set true, then previous exported zip files will be cleared on each export
+| autoDeleteZipOnExport | false | If set true, then previous exported zip files will be cleared on each export
+| autoClearLogs | false | If set true, then auto clear logs functionality will be enabled in app
 | zipFileName | "Output" | Name of zip file that will be exported
 | exportFileNamePreFix | "" | Name that will be appended to name of zip file that will be exported
 | exportFileNamePostFix | "" | Name that will be prepended to name of zip file that will be exported
